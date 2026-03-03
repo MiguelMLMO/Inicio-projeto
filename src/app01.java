@@ -1,0 +1,23 @@
+import java.util.ArrayList;
+
+public class app01 {
+    public static void main(String[] args) throws Exception {
+        
+        ArrayList<String> nomes = new ArrayList<>();
+
+        nomes.add("Ana");
+        nomes.add("Carlos");
+        nomes.add("Maria");
+
+        for(String nome : nomes){
+            System.out.println(nome);
+        }
+
+        System.out.println("Primeiro nome: " + nomes.get(0));
+        System.out.println("Tamanho" + nomes.size());
+        nomes.remove("Carlos");
+        System.out.println("segundo nome " + nomes.get(1));
+        System.out.println("Tamanho" + nomes.size());
+        
+    }
+}
